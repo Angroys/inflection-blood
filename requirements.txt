@@ -1,0 +1,2 @@
+# The original that run.py compares with
+inflection==0.6.1
